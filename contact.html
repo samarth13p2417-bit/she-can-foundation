@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | She Can Foundation</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Get in touch with She Can Foundation for questions, partnerships, and collaborations. Read our FAQ for quick answers.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Project Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-indicator"></div>
+
+    <!-- Preloader Overlay -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-logo"><i class="fas fa-hand-holding-heart"></i> She Can Foundation</div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo" id="nav-brand">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <span>She Can</span>
+                </a>
+                
+                <!-- Navigation Drawer -->
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                    <li class="mobile-only"><a href="get-involved.html" class="btn nav-cta">Donate Now</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <a href="get-involved.html" class="btn nav-cta">Donate Now</a>
+                    <div class="mobile-toggle" id="mobile-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contact Hero Header -->
+        <section class="about-hero">
+            <div class="container">
+                <h1 class="fade-in">Get In Touch</h1>
+                <p class="fade-in delay-1">Have any questions? Want to collaborate or partner with us? We'd love to hear from you.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section Details -->
+        <section class="contact-section section-padding" style="padding-top: 2rem;">
+            <div class="container">
+                <div class="contact-layout">
+                    
+                    <!-- LEFT COLUMN: Contact Details & Info Cards -->
+                    <div class="contact-info-cards fade-in">
+                        
+                        <!-- Email Card -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-details">
+                                <h3>Email Us</h3>
+                                <p>info@shecanfoundation.org</p>
+                                <p>partnerships@shecanfoundation.org</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-details">
+                                <h3>Call Us</h3>
+                                <p>+1 (555) 019-2834</p>
+                                <p>Mon - Fri, 9:00 AM - 5:00 PM PST</p>
+                            </div>
+                        </div>
+
+                        <!-- Location Card -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-details">
+                                <h3>Our HQ</h3>
+                                <p>128 Empowerment Way,</p>
+                                <p>San Francisco, CA 94103</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT COLUMN: Interactive Message Form -->
+                    <div class="contact-form-container glass-card fade-in delay-1">
+                        <h2>Send Us a Message</h2>
+                        
+                        <!-- Success Alert Message -->
+                        <div class="form-success-message" id="contact-success">
+                            <i class="fas fa-check-circle"></i> Message sent successfully! We will get back to you shortly.
+                        </div>
+
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="Jane Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" class="form-control" placeholder="jane@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-subject">Subject</label>
+                                <input type="text" id="contact-subject" class="form-control" placeholder="How can we help you?" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-msg">Your Message</label>
+                                <textarea id="contact-msg" class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section section-padding" style="background-color: var(--bg-panel); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Find quick answers to common questions about our programs, donations, and volunteering.</p>
+                </div>
+
+                <div class="faq-accordion fade-in">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How are my donations allocated?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                100% of public donations are allocated directly to program costs (academic fees, workshop material, skill center hardware). Our general operating costs are funded independently by corporate sponsors and foundations.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can I volunteer from a remote location?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Yes! We have virtual tutoring, technical coding mentoring, marketing support, and translation roles that can be completed from anywhere in the world.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Is She Can Foundation a registered non-profit?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Yes, we are a registered 501(c)(3) tax-exempt organization. All donations are tax-deductible to the full extent allowed by law.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How can my organization partner with the foundation?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                We welcome partnerships with corporations, educational institutions, and local community groups. Please reach out directly to partnerships@shecanfoundation.org or fill out our contact form with details.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-info">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>She Can</span>
+                    </a>
+                    <p>A non-profit organization dedicated to fostering self-sufficiency, equality, and leadership opportunities for women around the world.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a><i class="fas fa-envelope"></i> info@shecanfoundation.org</a></li>
+                        <li><a><i class="fas fa-phone"></i> +1 (555) 019-2834</a></li>
+                        <li><a><i class="fas fa-map-marker-alt"></i> 128 Empowerment Way, San Francisco, CA</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Newsletter</h4>
+                    <p style="margin-bottom: 1rem; font-size: 0.85rem;">Join our email listing to receive progress reports, impact stories, and volunteering alerts.</p>
+                    <form id="newsletter-form-contact" style="display: flex; gap: 0.5rem;" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                        <input type="email" placeholder="Your Email" class="form-control" style="padding: 0.75rem; font-size: 0.85rem;" required>
+                        <button type="submit" class="btn btn-primary" style="padding: 0.75rem 1.25rem; border-radius: var(--radius-sm);"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 She Can Foundation. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: var(--secondary);"></i> for social change</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

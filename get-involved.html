@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved | She Can Foundation</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Support She Can Foundation by donating through our interactive donation calculator or joining our global volunteer community.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Project Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-indicator"></div>
+
+    <!-- Preloader Overlay -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-logo"><i class="fas fa-hand-holding-heart"></i> She Can Foundation</div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo" id="nav-brand">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <span>She Can</span>
+                </a>
+                
+                <!-- Navigation Drawer -->
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html" class="active">Get Involved</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li class="mobile-only"><a href="get-involved.html" class="btn nav-cta">Donate Now</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <a href="get-involved.html" class="btn nav-cta">Donate Now</a>
+                    <div class="mobile-toggle" id="mobile-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Get Involved Hero Header -->
+        <section class="about-hero">
+            <div class="container">
+                <h1 class="fade-in">Join Our Mission</h1>
+                <p class="fade-in delay-1">Whether you make a financial contribution or share your time, you are building pathways to independence.</p>
+            </div>
+        </section>
+
+        <!-- Involvement Form Sections -->
+        <section class="involvement-section section-padding" style="padding-top: 2rem;">
+            <div class="container">
+                <div class="involvement-layout">
+                    
+                    <!-- LEFT PANEL: Dynamic Donation Widget -->
+                    <div class="donation-widget glass-card fade-in">
+                        <h2>Make a Donation</h2>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">Select your contribution level below to see the direct impact of your generosity.</p>
+                        
+                        <!-- Success Alert Message -->
+                        <div class="form-success-message" id="donation-success">
+                            <i class="fas fa-check-circle"></i> Thank you! Your donation request has been submitted.
+                        </div>
+
+                        <form id="donation-form">
+                            <!-- Amount Slider & Displays -->
+                            <div class="donation-result">
+                                <div class="donation-amount-display" id="donation-amount-display">$50</div>
+                                <div class="donation-impact-statement" id="donation-impact-statement">supports 1 woman in attending a month-long vocational/technical course.</div>
+                            </div>
+                            
+                            <div class="donation-slider-container">
+                                <input type="range" class="slider" id="donation-slider" min="10" max="500" value="50" step="5" aria-label="Choose donation amount">
+                                <div class="donation-presets">
+                                    <span class="donation-preset-val" data-value="10">$10</span>
+                                    <span class="donation-preset-val" data-value="25">$25</span>
+                                    <span class="donation-preset-val" data-value="50">$50</span>
+                                    <span class="donation-preset-val" data-value="100">$100</span>
+                                    <span class="donation-preset-val" data-value="250">$250</span>
+                                    <span class="donation-preset-val" data-value="500">$500</span>
+                                </div>
+                            </div>
+
+                            <!-- Billing Info -->
+                            <div class="form-group">
+                                <label for="donate-name">Full Name</label>
+                                <input type="text" id="donate-name" class="form-control" placeholder="Jane Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="donate-email">Email Address</label>
+                                <input type="email" id="donate-email" class="form-control" placeholder="jane@example.com" required>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                                <i class="fas fa-heart"></i> Process Donation
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- RIGHT PANEL: Volunteer Sign-Up Form -->
+                    <div class="volunteer-signup glass-card fade-in delay-1">
+                        <h2>Become a Volunteer</h2>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2rem;">Help us run training sessions, mentor students, translate, or organize events. We want to hear from you!</p>
+                        
+                        <!-- Success Alert Message -->
+                        <div class="form-success-message" id="volunteer-success">
+                            <i class="fas fa-check-circle"></i> Application received! We will contact you shortly.
+                        </div>
+
+                        <form id="volunteer-form">
+                            <div class="form-group">
+                                <label for="volunteer-name">Full Name</label>
+                                <input type="text" id="volunteer-name" class="form-control" placeholder="Jane Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="volunteer-email">Email Address</label>
+                                <input type="email" id="volunteer-email" class="form-control" placeholder="jane@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="volunteer-role">Preferred Area of Interest</label>
+                                <select id="volunteer-role" class="form-control" required style="appearance: auto;">
+                                    <option value="" disabled selected>Select an area</option>
+                                    <option value="mentorship">Student Mentorship & Guidance</option>
+                                    <option value="skills">Technical/Vocational Coaching</option>
+                                    <option value="marketing">Fundraising & Social Media</option>
+                                    <option value="community">Community Organizing & Events</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="volunteer-msg">Tell us about your background</label>
+                                <textarea id="volunteer-msg" class="form-control" rows="4" placeholder="Briefly describe your motivation or skills you'd like to share..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; background: linear-gradient(135deg, var(--secondary), var(--primary));">
+                                <i class="fas fa-paper-plane"></i> Submit Application
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-info">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>She Can</span>
+                    </a>
+                    <p>A non-profit organization dedicated to fostering self-sufficiency, equality, and leadership opportunities for women around the world.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a><i class="fas fa-envelope"></i> info@shecanfoundation.org</a></li>
+                        <li><a><i class="fas fa-phone"></i> +1 (555) 019-2834</a></li>
+                        <li><a><i class="fas fa-map-marker-alt"></i> 128 Empowerment Way, San Francisco, CA</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Newsletter</h4>
+                    <p style="margin-bottom: 1rem; font-size: 0.85rem;">Join our email listing to receive progress reports, impact stories, and volunteering alerts.</p>
+                    <form id="newsletter-form-involved" style="display: flex; gap: 0.5rem;" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                        <input type="email" placeholder="Your Email" class="form-control" style="padding: 0.75rem; font-size: 0.85rem;" required>
+                        <button type="submit" class="btn btn-primary" style="padding: 0.75rem 1.25rem; border-radius: var(--radius-sm);"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 She Can Foundation. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: var(--secondary);"></i> for social change</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
